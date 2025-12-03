@@ -1,0 +1,45 @@
+name: tazaa_news
+description: "this is  a tazaa news app which is better than any news app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_launcher_icons: ^0.14.4
+  http: ^1.6.0
+  url_launcher: ^6.3.2
+  cached_network: ^2.1.0
+  cached_network_image: ^3.4.1
+  intl: ^0.20.2
+  shared_preferences: ^2.5.3
+  device_preview: ^1.3.1
+  flutter_animated_icons: ^1.0.1
+  provider: ^6.1.5+1
+  share_plus: ^7.0.0
+  image_picker: ^1.1.2
+  video_player: ^2.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "images/tazaa.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/
+    - images/tazaa.png
